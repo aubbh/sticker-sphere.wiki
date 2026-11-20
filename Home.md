@@ -1,5 +1,6 @@
 # Super wiki pour ma copine
-[Le Figma](https://www.figma.com/board/bZF5LGryLB4nTm41AIQa94/tah-le-miro)
+[Figma orga](https://www.figma.com/board/bZF5LGryLB4nTm41AIQa94/tah-le-miro)
+[Les maquettes](https://www.figma.com/design/TgxXKhg18ClAw057hKHalf/Sticky-Sphere---maquettes)
 
 
 ## La gestion du git
