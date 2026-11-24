@@ -4,6 +4,6 @@
 
 
 ## La gestion du git
-[feat/fix/chore]/<numUS>/titre-en-anglais
+[feat/fix/chore]/numUS/titre-en-anglais
 
 [feat/fix/adds/chore]/explication en anglais
